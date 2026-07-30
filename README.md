@@ -1,3 +1,6 @@
+## Live Demo
+
+[View the SecureFlow dashboard](https://parisash.github.io/secureflow-cloud-assurance/)
 # SecureFlow — Cloud Security & Privacy Assurance
 
 ![SecureFlow dashboard preview](public/preview.png)
