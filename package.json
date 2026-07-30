@@ -1,7 +1,11 @@
 {
+  "name": "secureflow-cloud-assurance",
+  "private": true,
+  "version": "2.0.0",
+  "description": "Interactive cloud security, privacy and audit-evidence workflow dashboard.",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc --noEmit && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
@@ -10,13 +14,9 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.4",
-    "vite": "^5.4.11",
-    "typescript": "^5.7.2",
     "@types/react": "^18.3.12",
-    "@types/react-dom": "^18.3.1"
-  },
-  "name": "secureflow-cloud-assurance",
-  "private": true,
-  "version": "1.0.0",
-  "description": "Cloud security, privacy and audit-evidence workflow dashboard."
+    "@types/react-dom": "^18.3.1",
+    "typescript": "^5.7.2",
+    "vite": "^5.4.11"
+  }
 }
